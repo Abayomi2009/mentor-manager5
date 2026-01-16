@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.abayomi.mentormanager.controller.LandingController"
+            stylesheets="/css/landing.css">
+
+    <!-- CENTER CARD -->
+    <center>
+        <VBox spacing="14" alignment="CENTER" styleClass="card">
+
+            <Label text="MentorMates" styleClass="app-name"/>
+            <Label text="Learn. Connect. Level Up." styleClass="slogan"/>
+
+            <Label text="Welcome to MentorMates"
+                   styleClass="title"/>
+
+            <Label text="A friendly place for mentors, students, and admins to manage sessions, attendance, tasks, and progress — all in one cheerful dashboard."
+                   wrapText="true"
+                   styleClass="lead"/>
+
+            <HBox spacing="12" alignment="CENTER">
+                <Button fx:id="adminLoginButton" text="Mentor Login"  onAction="#mentorLogin"  styleClass="btn-primary"/>
+                <Button fx:id="studentLoginButton" text="Student Login" onAction="#studentLogin" styleClass="btn-primary"/>
+                <Button fx:id="mentorLoginButton" text="Admin Login"   onAction="#adminLogin"   styleClass="btn-primary"/>
+            </HBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

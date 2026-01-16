@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.abayomi.mentormanager.controller.LoginController"
+      alignment="CENTER"
+      spacing="15"
+      style="-fx-background-color: linear-gradient(#0f172a, #3b0764); -fx-padding: 50;">
+
+    <Label text="MentorMates Login"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+    <TextField fx:id="usernameField" promptText="Username" prefWidth="250"/>
+    <PasswordField fx:id="passwordField" promptText="Password" prefWidth="250"/>
+
+    <Button text="Login"
+            onAction="#handleLogin"
+            prefWidth="250"
+            style="-fx-background-color: #2563eb; -fx-text-fill: white;"/>
+
+    <Label fx:id="errorLabel" style="-fx-text-fill: red;"/>
+</VBox>

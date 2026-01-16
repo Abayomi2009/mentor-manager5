@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.abayomi.mentormanager.controller.StudentSignupController"
+            stylesheets="/css/studentsignup.css">
+
+    <children>
+        <HBox AnchorPane.topAnchor="0"
+              AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0"
+              AnchorPane.rightAnchor="0">
+
+            <!-- LEFT PANEL : INFO -->
+            <VBox HBox.hgrow="ALWAYS"
+                  alignment="CENTER_LEFT"
+                  spacing="18"
+                  styleClass="left-panel"
+                  style="-fx-padding: 35;">
+
+                <Label text="Join MentorManager"
+                       styleClass="hero-title"/>
+
+                <Label text="Your learning journey starts here."
+                       styleClass="hero-subtitle"/>
+
+                <Label text="Create an account to track sessions, monitor attendance, and grow with guidance from dedicated mentors."
+                       wrapText="true"
+                       styleClass="hero-text"/>
+
+            </VBox>
+
+            <!-- RIGHT PANEL : SIGNUP FORM -->
+            <VBox HBox.hgrow="ALWAYS"
+                  alignment="CENTER"
+                  spacing="14"
+                  styleClass="right-panel"
+                  style="-fx-padding: 40;">
+
+                <Label text="Student Signup"
+                       styleClass="form-title"/>
+
+                <TextField fx:id="nameField"
+                           promptText="Full Name"
+                           maxWidth="260"/>
+
+                <TextField fx:id="usernameField"
+                           promptText="Username"
+                           maxWidth="260"/>
+
+                <TextField fx:id="emailField"
+                           promptText="Email"
+                           maxWidth="260"/>
+
+                <PasswordField fx:id="passwordField"
+                               promptText="Password"
+                               maxWidth="260"/>
+
+                <PasswordField fx:id="confirmPasswordField"
+                               promptText="Confirm Password"
+                               maxWidth="260"/>
+
+                <Button fx:id="signupBtn"
+                        text="Create Account"
+                        maxWidth="180"/>
+
+                <Hyperlink fx:id="backToLoginLink"
+                           text="Already have an account? Login"/>
+
+            </VBox>
+        </HBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,35 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+/* LEFT PANEL */
+.left-panel {
+    -fx-background-color: linear-gradient(to bottom right, #283c86, #45a247);
+    -fx-text-fill: white;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-text-fill: #f0f0f0;
+    -fx-font-size: 14px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    -fx-background-color: #1e1e2f;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #2c2c3c;
+    -fx-text-base-color: #ffffff;
+}
+
+.list-view {
+    -fx-background-color: #2c2c3c;
+    -fx-text-fill: white;
+}

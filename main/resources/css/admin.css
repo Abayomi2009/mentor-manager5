@@ -1,0 +1,41 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+/* LEFT PANEL */
+.left-panel {
+    -fx-background-color: #2b5876;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 14px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    -fx-background-color: #1e1e2f;
+}
+
+.header {
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #ffcc00;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #e6b800;
+}

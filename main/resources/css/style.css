@@ -1,0 +1,55 @@
+.root {
+    -fx-font-family: "Segoe UI", "Inter", system-ui;
+    -fx-background-color: radial-gradient(radius 600px, #7c5cff33, transparent),
+                          radial-gradient(radius 500px, #00d4ff22, transparent),
+                          #0f1724;
+}
+
+/* Card */
+.card {
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-padding: 28;
+    -fx-background-radius: 14;
+    -fx-max-width: 600;
+}
+
+/* Text */
+.app-name {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.slogan {
+    -fx-text-fill: #98a0b3;
+}
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.lead {
+    -fx-text-fill: #98a0b3;
+    -fx-max-width: 500;
+}
+
+/* Buttons */
+.button {
+    -fx-padding: 10 18;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+}
+
+.btn-primary {
+    -fx-background-color: linear-gradient(to right, #7c5cff, #00d4ff);
+    -fx-text-fill: white;
+}
+
+.btn-ghost {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-border-color: rgba(255,255,255,0.2);
+    -fx-border-radius: 10;
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.abayomi.mentormanager.controller.MentorDashboardController"
+            stylesheets="/css/StudentDashboard.css">
+
+    <left>
+        <VBox styleClass="sidebar" spacing="10">
+            <Label text="MentorPanel" styleClass="sidebar-title"/>
+            <Button text="Dashboard"/>
+            <Button text="Students"/>
+            <Button text="Sessions"/>
+            <Button text="Logout"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="20" styleClass="main">
+            <Label fx:id="mentorNameLabel" styleClass="header"/>
+            <Label text="Today’s Session: Java OOP"/>
+        </VBox>
+    </center>
+
+</BorderPane>

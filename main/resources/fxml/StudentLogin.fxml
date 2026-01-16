@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.abayomi.mentormanager.controller.StudentLoginController"
+            stylesheets="/css/studentLogin.css">
+
+    <children>
+        <HBox AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+            <!-- LEFT PANEL: Marketing -->
+            <VBox spacing="20" alignment="CENTER_LEFT" styleClass="left-panel" HBox.hgrow="ALWAYS"
+                  style="-fx-padding: 30;">
+                <Label text="Welcome to MentorManager" styleClass="promo-title"/>
+                <Label text="Learn. Track. Succeed." styleClass="promo-subtitle"/>
+                <Label text="Easily track your sessions, attendance, and progress with our intuitive student platform."
+                       wrapText="true" styleClass="promo-text"/>
+            </VBox>
+
+            <!-- RIGHT PANEL: Login Form -->
+            <VBox spacing="15" alignment="CENTER" styleClass="right-panel" HBox.hgrow="ALWAYS"
+                  style="-fx-padding: 40;">
+                <Label text="Student Login" styleClass="title-label"/>
+
+                <TextField fx:id="usernameField" promptText="Username" maxWidth="250"/>
+                <PasswordField fx:id="passwordField" promptText="Password" maxWidth="250"/>
+
+                <Button fx:id="loginBtn" text="Login" maxWidth="150"/>
+                <Hyperlink fx:id="signupLink" text="Don't have an account? Sign up" />
+            </VBox>
+        </HBox>
+    </children>
+</AnchorPane>

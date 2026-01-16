@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.abayomi.mentormanager.controller.MentorLoginController"
+            stylesheets="/css/mentorLogin.css">
+
+    <children>
+        <HBox AnchorPane.topAnchor="0"
+              AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0"
+              AnchorPane.rightAnchor="0">
+
+            <!-- LEFT PANEL : INTRIGUING COPY -->
+            <VBox HBox.hgrow="ALWAYS"
+                  alignment="CENTER_LEFT"
+                  spacing="18"
+                  styleClass="left-panel"
+                  style="-fx-padding: 35;">
+
+                <Label text="Lead the Next Generation"
+                       styleClass="hero-title"/>
+
+                <Label text="Your guidance shapes futures."
+                       styleClass="hero-subtitle"/>
+
+                <Label text="MentorManager gives you the tools to track progress, guide students, and leave a lasting impact — all in one place."
+                       wrapText="true"
+                       styleClass="hero-text"/>
+
+            </VBox>
+
+            <!-- RIGHT PANEL : LOGIN -->
+            <VBox HBox.hgrow="ALWAYS"
+                  alignment="CENTER"
+                  spacing="15"
+                  styleClass="right-panel"
+                  style="-fx-padding: 40;">
+
+                <Label text="Mentor Login"
+                       styleClass="form-title"/>
+
+                <TextField fx:id="usernameField"
+                           promptText="Username"
+                           maxWidth="260"/>
+
+                <PasswordField fx:id="passwordField"
+                               promptText="Password"
+                               maxWidth="260"/>
+
+                <Button fx:id="loginBtn"
+                        text="Enter Dashboard"
+                        maxWidth="180"/>
+
+            </VBox>
+        </HBox>
+    </children>
+</AnchorPane>

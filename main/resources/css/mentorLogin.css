@@ -1,0 +1,57 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+/* LEFT PANEL */
+.left-panel {
+    -fx-background-color: linear-gradient(to bottom right, #1f4037, #99f2c8);
+}
+
+.hero-title {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.hero-subtitle {
+    -fx-text-fill: #eafff5;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.hero-text {
+    -fx-text-fill: #f5fffb;
+    -fx-font-size: 14px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    -fx-background-color: #1e1e2f;
+}
+
+.form-title {
+    -fx-text-fill: #4dd0e1;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.text-field, .password-field {
+    -fx-background-color: #2c2c3c;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #bdbdbd;
+    -fx-border-color: #444;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+}
+
+.button {
+    -fx-background-color: #4dd0e1;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #26c6da;
+}

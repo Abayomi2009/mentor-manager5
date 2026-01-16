@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.abayomi.mentormanager.student.StudentDashboardController"
+            stylesheets="/css/StudentDashboard.css">
+
+    <children>
+        <HBox AnchorPane.topAnchor="0"
+              AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0"
+              AnchorPane.rightAnchor="0">
+
+            <!-- LEFT PANEL : Welcome -->
+            <VBox HBox.hgrow="ALWAYS" spacing="15" styleClass="left-panel" style="-fx-padding: 30;">
+                <Label text="Welcome, Student!" styleClass="title"/>
+                <Label text="Track your sessions, attendance, and progress." styleClass="subtitle" wrapText="true"/>
+            </VBox>
+
+            <!-- RIGHT PANEL : Dashboard -->
+            <VBox HBox.hgrow="ALWAYS" spacing="10" styleClass="right-panel" style="-fx-padding: 30;">
+                <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE">
+
+                    <Tab text="Sessions">
+                        <ListView fx:id="sessionsList"/>
+                    </Tab>
+
+                    <Tab text="Attendance">
+                        <ListView fx:id="attendanceList"/>
+                    </Tab>
+
+                    <Tab text="Topics">
+                        <ListView fx:id="topicsList"/>
+                    </Tab>
+
+                </TabPane>
+            </VBox>
+
+        </HBox>
+    </children>
+</AnchorPane>

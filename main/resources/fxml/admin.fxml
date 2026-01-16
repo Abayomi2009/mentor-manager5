@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.abayomi.mentormanager.controller.AdminController"
+            stylesheets="/css/admin.css">
+
+    <children>
+        <HBox AnchorPane.topAnchor="0"
+              AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0"
+              AnchorPane.rightAnchor="0">
+
+            <!-- LEFT PANEL : INFO -->
+            <VBox HBox.hgrow="ALWAYS"
+                  alignment="CENTER_LEFT"
+                  spacing="15"
+                  styleClass="left-panel"
+                  style="-fx-padding: 30;">
+                <Label text="Admin Dashboard" styleClass="title"/>
+                <Label text="Manage mentors, students, and sessions from one place."
+                       wrapText="true"
+                       styleClass="subtitle"/>
+            </VBox>
+
+            <!-- RIGHT PANEL : ACTIONS -->
+            <VBox HBox.hgrow="ALWAYS"
+                  alignment="CENTER"
+                  spacing="15"
+                  styleClass="right-panel"
+                  style="-fx-padding: 40;">
+
+                <Label text="Admin Actions" styleClass="header"/>
+
+                <Button fx:id="manageStudentsBtn" text="Manage Students" maxWidth="220"/>
+                <Button fx:id="manageMentorsBtn" text="Manage Mentors" maxWidth="220"/>
+                <Button fx:id="viewSessionsBtn" text="View Sessions" maxWidth="220"/>
+                <Button fx:id="logoutBtn" text="Logout" maxWidth="220"/>
+
+            </VBox>
+        </HBox>
+    </children>
+</AnchorPane>

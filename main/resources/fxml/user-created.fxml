@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.abayomi.mentormanager.controller.UserCreatedController"
+      alignment="CENTER"
+      spacing="20"
+      styleClass="root-success">
+
+    <VBox alignment="CENTER" spacing="15" styleClass="success-card">
+        <Label text="🎉" styleClass="icon"/>
+        <Label text="User Created!" styleClass="success-title"/>
+        <Label text="The account has been successfully created and is now active." styleClass="success-text"/>
+        <Button text="Back to Dashboard" onAction="#backToDashboard" styleClass="btn-dashboard"/>
+    </VBox>
+</VBox>

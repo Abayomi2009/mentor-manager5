@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.abayomi.mentormanager.controller.StudentLoginController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="400"
+      prefHeight="300">
+
+    <Label text="Student Login" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <VBox spacing="10">
+
+        <TextField fx:id="emailField" promptText="Email"/>
+        <PasswordField fx:id="passwordField" promptText="Password"/>
+
+        <Button text="Login" onAction="#handleLogin"/>
+    </VBox>
+
+    <HBox spacing="5">
+        <Label text="Don't have an account?"/>
+        <Hyperlink text="Sign Up" onAction="#goToSignUp"/>
+    </HBox>
+
+</VBox>

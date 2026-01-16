@@ -1,0 +1,66 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #0f1724, #1e293b);
+    -fx-padding: 50;
+    -fx-font-family: "Arial";
+}
+
+.login-card {
+    -fx-background-color: rgba(0,0,0,0.55);
+    -fx-padding: 30;
+    -fx-spacing: 15;
+    -fx-alignment: center;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10,0,0,0);
+}
+
+.title {
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00d4ff;
+}
+
+.subtitle {
+    -fx-font-size: 14;
+    -fx-text-fill: #cbd5e1;
+}
+
+.label {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-weight: bold;
+}
+
+.input {
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+    -fx-background-color: white;
+    -fx-text-fill: black;
+}
+
+.btn-login {
+    -fx-background-color: #008cff;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+}
+
+.btn-login:hover {
+    -fx-background-color: #00a6ff;
+}
+
+.btn-signup {
+    -fx-background-color: #00c853;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+}
+
+.btn-signup:hover {
+    -fx-background-color: #00e676;
+}
+
+.signup-link {
+    -fx-text-fill: #38bdf8;
+    -fx-underline: true;
+}

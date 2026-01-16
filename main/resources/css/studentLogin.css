@@ -1,0 +1,68 @@
+/* Root styling */
+.root {
+    -fx-font-family: "Arial";
+}
+
+/* LEFT PANEL: Marketing */
+.left-panel {
+    -fx-background-color: #ff6f61; /* strong warm color */
+    -fx-padding: 30;
+}
+
+.promo-title {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.promo-subtitle {
+    -fx-text-fill: #fff2cc;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.promo-text {
+    -fx-text-fill: #fefefe;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+}
+
+/* RIGHT PANEL: Login */
+.right-panel {
+    -fx-background-color: #1e1e2f; /* dark professional theme */
+    -fx-padding: 40;
+}
+
+.title-label {
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.text-field, .password-field {
+    -fx-background-color: #2c2c3c;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #bbbbbb;
+    -fx-border-color: #444;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5 10 5 10;
+}
+
+.button {
+    -fx-background-color: #ffcc00;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+}
+
+.button:hover {
+    -fx-background-color: #e6b800;
+}
+
+.hyperlink {
+    -fx-text-fill: #cccccc;
+}
+.hyperlink:hover {
+    -fx-text-fill: #ffcc00;
+}

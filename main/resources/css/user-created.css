@@ -1,0 +1,39 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #00c6ff, #0072ff);
+    -fx-padding: 40;
+    -fx-alignment: center;
+}
+
+/* Emoji icon */
+.icon {
+    -fx-font-size: 70px;
+}
+
+/* Title */
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Description */
+.description {
+    -fx-font-size: 15px;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+    -fx-text-alignment: center;
+    -fx-max-width: 300;
+}
+
+/* Button */
+.primary-button {
+    -fx-background-color: white;
+    -fx-text-fill: #0072ff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 25;
+}
+
+.primary-button:hover {
+    -fx-background-color: #e6e6e6;
+}
